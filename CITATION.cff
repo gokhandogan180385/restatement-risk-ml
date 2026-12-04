@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Restatement Risk ML: Explainable machine learning for predicting financial restatements from SEC data"
+authors:
+  - family-names: Dogan
+    given-names: Gokhan
+version: "0.2"
+date-released: 2026-12-04
+license: MIT
+doi: 10.5281/zenodo.24769919
+repository-code: "https://github.com/gokhandogan180385/restatement-risk-ml"
+keywords:
+  - machine learning
+  - explainable AI
+  - SHAP
+  - financial restatements
+  - fraud detection
+  - forensic accounting
+  - SEC EDGAR
+  - XBRL

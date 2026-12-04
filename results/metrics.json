@@ -1,0 +1,75 @@
+{
+  "train_rows": 28791,
+  "train_positives": 995,
+  "test_rows": 16793,
+  "test_positives": 632,
+  "test_base_rate": 0.0376,
+  "train_period": "10-Ks filed 2011-2019",
+  "test_period": "10-Ks filed 2020-01 to 2024-11",
+  "companies": 7858,
+  "models": {
+    "Beneish M-score (1999 rule)": {
+      "roc_auc": 0.469,
+      "pr_auc": 0.0442,
+      "precision_top1pct": 0.0778,
+      "recall_top1pct": 0.021,
+      "precision_top5pct": 0.0715,
+      "recall_top5pct": 0.095,
+      "precision_top10pct": 0.0584,
+      "recall_top10pct": 0.155,
+      "lift_top5pct": 1.9,
+      "rule_flags_pct": 0.154,
+      "rule_precision": 0.0567,
+      "rule_recall": 0.233
+    },
+    "Logistic regression (glass-box)": {
+      "roc_auc": 0.714,
+      "pr_auc": 0.0821,
+      "precision_top1pct": 0.1437,
+      "recall_top1pct": 0.038,
+      "precision_top5pct": 0.112,
+      "recall_top5pct": 0.149,
+      "precision_top10pct": 0.1024,
+      "recall_top10pct": 0.272,
+      "lift_top5pct": 2.98
+    },
+    "Gradient boosting + SHAP": {
+      "roc_auc": 0.732,
+      "pr_auc": 0.0903,
+      "precision_top1pct": 0.1257,
+      "recall_top1pct": 0.033,
+      "precision_top5pct": 0.1144,
+      "recall_top5pct": 0.152,
+      "precision_top10pct": 0.0977,
+      "recall_top10pct": 0.259,
+      "lift_top5pct": 3.04
+    }
+  },
+  "boosting_by_filing_year": {
+    "2020": {
+      "rows": 3333,
+      "restatements": 98,
+      "roc_auc": 0.727
+    },
+    "2021": {
+      "rows": 3345,
+      "restatements": 139,
+      "roc_auc": 0.728
+    },
+    "2022": {
+      "rows": 3438,
+      "restatements": 137,
+      "roc_auc": 0.733
+    },
+    "2023": {
+      "rows": 3467,
+      "restatements": 145,
+      "roc_auc": 0.734
+    },
+    "2024": {
+      "rows": 3210,
+      "restatements": 113,
+      "roc_auc": 0.741
+    }
+  }
+}
