@@ -1,0 +1,8 @@
+# SEC bulk downloads and the built dataset (re-created by build_dataset.py; ~3 GB)
+data/raw/
+data/firm_years.parquet
+build.log
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
